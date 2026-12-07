@@ -1,6 +1,6 @@
-# MistWarp
+# JakeWarp
 
-The MistWarp projects in one place. Each project keeps its own repository and
+The JakeWarp projects in one place. Each project keeps its own repository and
 its own history; this repo references them as git submodules pinned to a
 specific commit, so a single checkout gives you the whole stack at a known-good
 combination.
@@ -8,8 +8,8 @@ combination.
 ## Getting a checkout
 
 ```sh
-git clone --recurse-submodules https://github.com/MistWarp/mistwarp.git
-cd mistwarp
+git clone --recurse-submodules https://github.com/JakeWarp/jakewarp.git
+cd jakewarp
 ```
 
 If you already cloned without submodules:
@@ -22,18 +22,18 @@ npm run setup
 
 | Path | Repository | Branch |
 | --- | --- | --- |
-| `packages/scratch-audio` | [MistWarp/scratch-audio](https://github.com/MistWarp/scratch-audio) | `develop` |
-| `packages/scratch-blocks` | [MistWarp/scratch-blocks](https://github.com/MistWarp/scratch-blocks) | `develop` |
-| `packages/scratch-gui` | [MistWarp/scratch-gui](https://github.com/MistWarp/scratch-gui) | `develop` |
-| `packages/scratch-paint` | [MistWarp/scratch-paint](https://github.com/MistWarp/scratch-paint) | `develop` |
-| `packages/scratch-render` | [MistWarp/scratch-render](https://github.com/MistWarp/scratch-render) | `develop` |
-| `packages/scratch-vm` | [MistWarp/scratch-vm](https://github.com/MistWarp/scratch-vm) | `develop` |
-| `apps/docs` | [MistWarp/docs](https://github.com/MistWarp/docs) | `master` |
-| `apps/desktop` | [MistWarp/desktop](https://github.com/MistWarp/desktop) | `master` |
-| `apps/packager` | [MistWarp/packager](https://github.com/MistWarp/packager) | `master` |
-| `apps/unpackager` | [MistWarp/unpackager](https://github.com/MistWarp/unpackager) | `main` |
-| `services/api` | [MistWarp/api](https://github.com/MistWarp/api) | `main` |
-| `services/warptheme` | [MistWarp/warptheme](https://github.com/MistWarp/warptheme) | `main` |
+| `packages/scratch-audio` | [JakeWarp/scratch-audio](https://github.com/JakeWarp/scratch-audio) | `develop` |
+| `packages/scratch-blocks` | [JakeWarp/scratch-blocks](https://github.com/JakeWarp/scratch-blocks) | `develop` |
+| `packages/scratch-gui` | [JakeWarp/scratch-gui](https://github.com/JakeWarp/scratch-gui) | `develop` |
+| `packages/scratch-paint` | [JakeWarp/scratch-paint](https://github.com/JakeWarp/scratch-paint) | `develop` |
+| `packages/scratch-render` | [JakeWarp/scratch-render](https://github.com/JakeWarp/scratch-render) | `develop` |
+| `packages/scratch-vm` | [JakeWarp/scratch-vm](https://github.com/JakeWarp/scratch-vm) | `develop` |
+| `apps/docs` | [JakeWarp/docs](https://github.com/JakeWarp/docs) | `master` |
+| `apps/desktop` | [JakeWarp/desktop](https://github.com/JakeWarp/desktop) | `master` |
+| `apps/packager` | [JakeWarp/packager](https://github.com/JakeWarp/packager) | `master` |
+| `apps/unpackager` | [JakeWarp/unpackager](https://github.com/JakeWarp/unpackager) | `main` |
+| `services/api` | [JakeWarp/api](https://github.com/JakeWarp/api) | `main` |
+| `services/warptheme` | [JakeWarp/warptheme](https://github.com/JakeWarp/warptheme) | `main` |
 
 `services/realtime` and `services/status-worker` are not submodules. They had no
 repository of their own, so their files live directly in this repo.
@@ -46,7 +46,7 @@ starts on the branch named in `.gitmodules`:
 ```sh
 cd packages/scratch-gui
 git checkout develop        # if you are on a detached HEAD
-# edit, commit, push to MistWarp/scratch-gui as usual
+# edit, commit, push to JakeWarp/scratch-gui as usual
 ```
 
 That push updates the project's own repo. To record the new commit here as well:
